@@ -1,5 +1,5 @@
 {
-  "name": "@thedaviddias/mcp-llms-txt-explorer",
+  "name": "@iflow-mcp/mcp-llms-txt-explorer",
   "version": "0.2.0",
   "description": "A Model Context Protocol server for exploring websites with llms.txt files",
   "type": "module",
